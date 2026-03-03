@@ -14,7 +14,7 @@
   - [Data Source](initial-project-configuration/data-source/README.md)
     - [Calendar](initial-project-configuration/data-source/calendar.md)
     - [Variables](initial-project-configuration/data-source/variables.md)
-    - [Agregation modes](initial-project-configuration/data-source/aggregation-modes.md)
+    - [Aggregation modes](initial-project-configuration/data-source/aggregation-modes.md)
     - [Reducing form size](initial-project-configuration/data-source/reducing-form-size.md)
   - [Logical Framework](initial-project-configuration/logical-framework/README.md)
     - [Indicators](initial-project-configuration/logical-framework/indicators.md)

@@ -1,6 +1,6 @@
 {% hint style="info" %}
 Resist the temptation to put all the data that you need to compute your indicators in a single data source.
-By doing so your risk loosing most of what makes Monitool useful:
+By doing so you risk losing most of what makes Monitool useful:
 
 - Track the quality and progress of data collection
 - Assign data collection tasks to identified users
@@ -11,7 +11,7 @@ By doing so your risk loosing most of what makes Monitool useful:
 ## Definition
 
 Data sources should represent a single source of data that is backed by actual data collection in the field.
-It describe how and when data is collected to compute indicators.
+It describes how and when data is collected to compute indicators.
 
 As a general rule, a data source is a document or a system that contains data that is relevant to the project.
 

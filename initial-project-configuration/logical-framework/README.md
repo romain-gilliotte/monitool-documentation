@@ -6,7 +6,7 @@ You can define as many logframes as you want for a project. This allows you to h
 
 ## Anatomy of a logframe
 
-In monitool, a logframe is composed of the following elements:
+In Monitool, a logframe is composed of the following elements:
 
 - General objective, which is the highest-level goal of the project
 - Specific objectives, which are the goals that need to be achieved to reach the general objective. This can also be called "purposes"

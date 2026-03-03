@@ -29,4 +29,4 @@ Multiple types of files are supported for the upload of paper forms, including:
 - PDF files with as many pages as you want
 - ZIP files with images or PDFs
 
-If you are receiving the pictures by whatsapp, you simply drag & drop from [Whatsapp Web](https://web.whatsapp.com/) conversations.
+If you are receiving the pictures by WhatsApp, you simply drag & drop from [Whatsapp Web](https://web.whatsapp.com/) conversations.

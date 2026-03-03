@@ -5,7 +5,7 @@ The difficulty with disaggregations is that there are trade-offs to be made:
 
 Remember that because Monitool [does not support disaggregated data](../limits.md), the size of the form grows exponentially with the number of disaggregations.
 
-Usually, those forms are not meant to be filled by hand, but rather to be filled using the [Excel data entry method](../data-entry/excel-data-entry.md), it is still important to keep them manageable. Consider forms with more than 50 fields as a warning flag and a certainty for a lot of data entry errors.
+Even though those forms are usually not meant to be filled by hand but rather using the [Excel data entry method](../data-entry/excel-data-entry.md), it is still important to keep them manageable. Consider forms with more than 50 fields as a warning flag and a certainty for a lot of data entry errors.
 
 | # of disaggregations | # of elements in each disaggregation | # of fields in the form for that variable |
 | -------------------- | ------------------------------------ | ----------------------------------------- |

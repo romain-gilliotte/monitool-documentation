@@ -47,7 +47,7 @@ When you define disaggregations, you can group their elements. This is useful fo
 
 {% hint style="warning" %}
 
-The number of fields in form grows exponentially with the number of disaggregations for any given variable.
+The number of fields in a form grows exponentially with the number of disaggregations for any given variable.
 Check out the [reducing form size](./reducing-form-size.md) guide.
 
 {% endhint %}
@@ -56,7 +56,7 @@ Check out the [reducing form size](./reducing-form-size.md) guide.
 
 {% embed url="https://app.arcade.software/share/MXkjj4WzPFlF9Ltjq0ub" %}
 
-The data entry layout fields are only displayed when you use disaggregations: they defines the layout of the table that will be used to enter the data.
+The data entry layout fields are only displayed when you use disaggregations: they define the layout of the table that will be used to enter the data.
 
-- Choose the structure of the table (e.g. do you want a table with 2 columns and 3 rows, or 2 columns and 3 rows?)
+- Choose the structure of the table (e.g. do you want a table with 2 columns and 3 rows, or 3 columns and 2 rows?)
 - Choose which disaggregations will be columns and which will be rows
