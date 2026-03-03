@@ -2,7 +2,7 @@
 
 {% embed url="https://app.arcade.software/share/BtMCxZlXhwQUWUzd0qcn" %}
 
-Registering is simple and free. No credit cards details needed!
+Registering is simple and free. No credit card details needed!
 
 ## Steps
 
@@ -15,7 +15,7 @@ Registering is simple and free. No credit cards details needed!
 
 To prevent losing projects because of staff turn-over, we strongly recommend to only use professional email accounts, which will link your project to your NGO.
 
-Registering with your work email will make it possible for future workers on you NGO to reclaim your Monitool workspace, in case you forgot to transfer it before the end of your contract!
+Registering with your work email will make it possible for future workers at your NGO to reclaim your Monitool workspace, in case you forgot to transfer it before the end of your contract!
 
 ### If you choose to register using Single Sign-on
 

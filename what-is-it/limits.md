@@ -8,7 +8,7 @@ Monitool is designed to work with quantitative indicators, not qualitative ones.
 
 If you want to track qualitative indicators, you will need to convert them into quantitative indicators. For example, if you want to track the quality of a service, you could create a quantitative indicator that measures the number of complaints received about that service, or the number of times the service was rated as "good" or "bad".
 
-By doing that you will lose some of the nuance of the qualitative data, but will be able to mesure progress over time and compare the quality of different services.
+By doing that you will lose some of the nuance of the qualitative data, but will be able to measure progress over time and compare the quality of different services.
 
 ## Not a data collection tool
 

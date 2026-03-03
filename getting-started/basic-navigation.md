@@ -27,6 +27,6 @@ Each project is split into two main views: the configuration and user views:
 - In the configuration view, you can set up your project, add sites, create forms, enter logical frameworks. It's all about defining the structure of your project.
 - In the user view, you can enter data, generate reports, and visualize your data. It's all about using the project you have set up.
 
-When you login Monitool for the first time, you will be greeted by the Gondwana project. This project is a fictional project that will help you understand how Monitool works.
+When you log in to Monitool for the first time, you will be greeted by the Gondwana project. This project is a fictional project that will help you understand how Monitool works.
 
 Learn more about the Gondwana project [here](./the-gondwana-project.md).

@@ -17,13 +17,13 @@ In this simple case, download the template from Monitool, fill it with your data
 
 # Dealing with disaggregated data
 
-Monitool is designed to work with aggregated data, such as the number of patients seen in a health center in a given day, or the number of children vaccinated in a given month. Arbitrary levels of aggregation are supported, from daily to yearly, spliting the data by any dimension you want (e.g. gender, age, location, etc.).
+Monitool is designed to work with aggregated data, such as the number of patients seen in a health center in a given day, or the number of children vaccinated in a given month. Arbitrary levels of aggregation are supported, from daily to yearly, splitting the data by any dimension you want (e.g. gender, age, location, etc.).
 
-However, disaggregated data, such as individual patient records, are not navitely supported.
+However, disaggregated data, such as individual patient records, are not natively supported.
 
 This ensures that you can't accidentally expose personal data, but also frees you from the burden of managing personal data in your monitoring system and needing to comply with data protection regulations: you can keep the individual patient records in a secure place, and only upload the aggregated data in Monitool.
 
-But that creates a problem: how do go a tally sheet, containing one line per patient seen in a health center in a given day, into a format that Monitool can understand?
+But that creates a problem: how do you go from a tally sheet, containing one line per patient seen in a health center in a given day, into a format that Monitool can understand?
 
 You are probably already using Excel for that, and that's why we recommend that you continue doing just that.
 

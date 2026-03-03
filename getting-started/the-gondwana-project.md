@@ -1,8 +1,8 @@
 # The Gondwana project
 
-When you login Monitool for the first time, you will be greeted by the [Gondwana](https://en.wikipedia.org/wiki/Gondwana) project. This project is a fictional project that will help you understand how Monitool works.
+When you log in to Monitool for the first time, you will be greeted by the [Gondwana](https://en.wikipedia.org/wiki/Gondwana) project. This project is a fictional project that will help you understand how Monitool works.
 
-You can use it as to learn how to create a project, add sites, add data, and generate reports. You can also use it to test the different features of Monitool, or as a reference when you are creating your own project.
+You can use it to learn how to create a project, add sites, add data, and generate reports. You can also use it to test the different features of Monitool, or as a reference when you are creating your own project.
 
 ## User-view
 
@@ -49,9 +49,9 @@ To open the "Configuration-view" of the Gondwana project, click on the "⚙ Conf
 
 You can start by visiting the [Data sources](../initial-project-configuration/data-source.md) section of the Gondwana project to see how data sources are set up.
 
-A data source represent a process that generates data that you want to bring into monitool.
+A data source represents a process that generates data that you want to bring into Monitool.
 
-It can be technical, like databases, a HMIS systems, but most of the time simple things are used, like tally sheets to report the number of patients seen in a health center in a given day.
+It can be technical, like databases or HMIS systems, but most of the time simple things are used, like tally sheets to report the number of patients seen in a health center in a given day.
 
 ### Logical Frameworks
 
@@ -61,7 +61,7 @@ You can then visit the [Logical Frameworks](../initial-project-configuration/log
 
 A logical framework is a tool used to design, monitor, and evaluate projects. It is a structured way of presenting the project design, objectives, and indicators.
 
-In monitool we use the following structure:
+In Monitool we use the following structure:
 
 - **General Objective**: The overall goal of the project.
 - **Specific Objectives**: The intermediate goals that will help achieve the general objective.

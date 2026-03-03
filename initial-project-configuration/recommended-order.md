@@ -6,7 +6,7 @@ While this approach certainly works if you already have a clear idea of the whol
 
 You may find yourself collecting data that you don't need, or need to refactor your project structure as you refine your logical framework.
 
-The recommended order for setting up a project in Monitool is as follows
+The recommended order for setting up a project in Monitool is as follows:
 
 ## 1. Basic information and sites
 
